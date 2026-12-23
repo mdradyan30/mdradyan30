@@ -7,7 +7,7 @@
 - **Education:** BSc in Geography (2019)
 - **Website:** [mdradyan.com](https://mdradyan.com)
 - **LinkedIn:** [in/md-radyan](https://www.linkedin.com/in/md-radyan/)
-- **Email:** mdradyan30@gmail.com
+- **Email:** radyan@mdradyan.com
 
 ## Featured work
 
